@@ -1,0 +1,126 @@
+.bypassBanner {
+  margin: -4px 0 16px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  background: color-mix(in srgb, #f59e0b 16%, var(--surface));
+  border: 1px solid color-mix(in srgb, #f59e0b 40%, transparent);
+  color: var(--text);
+}
+
+.wrap {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  min-height: 100vh;
+  display: flex;
+  align-items: stretch;
+}
+
+.sidebar {
+  width: 232px;
+  min-width: 232px;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  background: color-mix(in srgb, var(--surface) 86%, #eef2ff);
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logoArea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.nav {
+  display: grid;
+  gap: 6px;
+}
+
+.link {
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.link:hover {
+  background: var(--surface-soft);
+}
+
+.linkActive {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.bottomArea {
+  margin-top: auto;
+  padding-top: 12px;
+  display: grid;
+  gap: 10px;
+}
+
+.profileLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 10px;
+  background: var(--surface);
+}
+
+.profileLinkActive {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.profileIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-soft);
+  font-size: 14px;
+}
+
+.workspaceText {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 24px 28px;
+}
+
+@media (max-width: 960px) {
+  .wrap {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    position: static;
+  }
+
+  .content {
+    padding: 16px;
+  }
+}
+

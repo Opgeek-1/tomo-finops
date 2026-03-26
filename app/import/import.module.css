@@ -1,0 +1,188 @@
+.page {
+  display: grid;
+  gap: 20px;
+  padding-bottom: 28px;
+}
+
+.header {
+  display: grid;
+  gap: 6px;
+}
+
+.title {
+  margin: 0;
+  font-size: 30px;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+}
+
+.main {
+  display: grid;
+  gap: 16px;
+}
+
+.secondary {
+  max-width: 780px;
+  opacity: 0.9;
+}
+
+.dropzoneWrap {
+  display: grid;
+  gap: 10px;
+}
+
+.dropzone {
+  min-height: 420px;
+  border: 2px dashed #d6d9e4;
+  border-radius: 20px;
+  background: #f6f7fb;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+}
+
+.dropzoneHover {
+  border-color: var(--primary);
+}
+
+.dropzoneActive {
+  border-width: 3px;
+  border-color: var(--primary);
+  background: color-mix(in srgb, var(--primary) 10%, #f6f7fb);
+}
+
+.dropzoneLoading {
+  border-color: color-mix(in srgb, var(--primary) 75%, #d6d9e4);
+}
+
+.dropzoneInner {
+  text-align: center;
+  max-width: 620px;
+}
+
+.dropzoneTitle {
+  margin: 0;
+  font-size: clamp(32px, 4.2vw, 40px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.dropzoneSubtitle {
+  margin: 10px 0 0;
+  color: #6b7280;
+}
+
+.dropzoneHint {
+  margin: 6px 0 0;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.dropzoneAction {
+  margin-top: 14px;
+}
+
+.dropzoneMeta {
+  margin: 10px 0 0;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.toastSuccess,
+.toastError {
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+.toastSuccess {
+  background: #ebf9ee;
+  color: #166534;
+  border: 1px solid #b6e2c0;
+}
+
+.toastError {
+  background: #fff1f1;
+  color: #b42318;
+  border: 1px solid #f6c2c0;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  border: 3px solid #d9dded;
+  border-top-color: var(--primary);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.manualWrap {
+  display: grid;
+  gap: 10px;
+}
+
+.manualToggle {
+  justify-self: start;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.manualCard {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: #fcfcfe;
+  padding: 14px;
+}
+
+.manualGrid {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.inputLabel {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.inputLabel input {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: white;
+  padding: 9px 10px;
+}
+
+.manualCard input,
+.manualCard select {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: white;
+  padding: 9px 10px;
+}
+
+.manualAction {
+  margin-top: 12px;
+}
+
+.manualResult {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #6b7280;
+}
